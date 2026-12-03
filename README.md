@@ -43,3 +43,7 @@ This is a front-end UI concept, not a functioning e-commerce application. Produc
 ## Notes
 
 The responsive rules are implemented in the stylesheet, but the page should still be checked manually at common mobile, tablet, and desktop viewport sizes before being presented as production-ready.
+
+## Website Preview
+
+![HoneyTreats Homepage](homepage.webp)
