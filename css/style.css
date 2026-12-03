@@ -1,4 +1,4 @@
-Reset and base
+/* Reset and base styles */
 * {
     margin: 0;
     padding: 0;
@@ -1429,6 +1429,179 @@ hr {
     100% {
         color: #ff4757; 
         transform: scale(1.5);
+    }
+}
+
+/* Responsive layout improvements */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 1024px) {
+    .container {
+        width: 92%;
+    }
+
+    .main-header {
+        height: auto;
+        padding: 14px 0;
+        justify-content: center;
+    }
+
+    .linksNav ul {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .navBtn {
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    .trending-products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .features .container {
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+
+    .feature-box {
+        flex: 1 1 40%;
+    }
+}
+
+@media (max-width: 700px) {
+    .top-header {
+        height: auto;
+        padding: 12px 0;
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .links-left,
+    .links-right {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .links-left a,
+    .links-right a {
+        margin: 0;
+    }
+
+    .main-header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .linksNav,
+    .linksNav ul {
+        width: 100%;
+    }
+
+    .linksNav ul {
+        justify-content: center;
+        gap: 4px;
+    }
+
+    .navBtn {
+        font-size: 14px;
+        padding: 7px 6px;
+    }
+
+    .dropMenu {
+        left: 50%;
+        transform: translateX(-50%) scale(0);
+        max-width: min(280px, 90vw);
+    }
+
+    .dropMenuMain:hover .dropMenu,
+    .dropMenuMain:focus-within .dropMenu {
+        transform: translateX(-50%) scale(1);
+    }
+
+    .iconsSide {
+        justify-content: center;
+    }
+
+    .offerBar {
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .main-container,
+    .section1,
+    .trending-header,
+    .footer-site > div {
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+    }
+
+    .main-container {
+        padding: 36px 0;
+    }
+
+    .main-text,
+    .main-image {
+        width: 100%;
+        text-align: center;
+    }
+
+    .section1 .div1 {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .trending-products {
+        grid-template-columns: 1fr;
+    }
+
+    .trending-header {
+        text-align: center;
+    }
+
+    .category-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .feature-box {
+        flex: 1 1 100%;
+    }
+
+    .footer-site .div1 div input {
+        width: min(100%, 400px);
+    }
+
+    .footer-site .div1 .send-email {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .footer-site .div1 div .subscribe {
+        margin-left: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
     }
 }
 
