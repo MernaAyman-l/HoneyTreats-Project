@@ -1,49 +1,59 @@
-# HoneyTreats — Bakery & Sweets Storefront UI
+# HoneyTreats — Bakery & Sweets Storefront
 
-A multi-section bakery storefront concept built with semantic HTML5 and custom CSS3. The project focuses on front-end layout, product presentation, navigation styling, hover effects, and responsive page structure.
+A responsive front-end storefront concept for a bakery and sweets brand, built with semantic HTML5 and custom CSS3. The project focuses on visual presentation, product discovery, navigation, and responsive layouts.
 
-## Preview
+## Website Preview
 
-Open `index.html` in a modern browser, or run the folder with VS Code Live Server.
+![HoneyTreats homepage](homepage.png)
+
+## Overview
+
+HoneyTreats is a multi-section website concept that presents a bakery's products, promotions, services, and customer feedback through a warm storefront-style interface.
 
 ## Features
 
-- Header with utility links, navigation, dropdown menu, and promotional banner.
-- Hero section with call-to-action styling.
-- Featured product/category cards.
-- Product showcase cards with CSS hover/flip presentation.
-- Customer testimonial, baking-news highlights, service features, and footer.
+- Header with utility links, primary navigation, dropdown menu, and promotional banner.
+- Hero section with prominent call-to-action styling.
+- Featured categories and product cards.
+- Product showcase cards with hover/flip effects.
+- Customer testimonials and baking-news highlights.
+- Service highlights and footer section.
 - Responsive layout adjustments for tablet and mobile screen widths.
-- Reduced-motion support for users who prefer fewer animations.
+- Reduced-motion support for visitors who prefer fewer animations.
 
 ## Tech Stack
 
-- HTML5
-- CSS3 (Flexbox, Grid, transitions, media queries)
-- Font Awesome icons (local assets and CDN stylesheet)
-- Google Fonts
+- **HTML5** — semantic page structure.
+- **CSS3** — Flexbox, Grid, transitions, hover effects, and media queries.
+- **Font Awesome** — icons through local assets and CDN stylesheet.
+- **Google Fonts** — typography.
 
 ## Project Structure
 
-- `index.html` — page markup and content.
-- `css/style.css` — custom styling and responsive rules.
-- `css/all.css` and `webfonts/` — local Font Awesome assets.
-- `images/` — image assets used throughout the page.
+```text
+HoneyTreats-Project/
+├── index.html
+├── README.md
+├── homepage.png
+├── css/
+│   ├── style.css
+│   └── all.css
+├── images/
+└── webfonts/
+```
 
 ## Run Locally
 
 1. Clone or download this repository.
 2. Keep the `css/`, `images/`, and `webfonts/` folders beside `index.html`.
-3. Open `index.html` in a browser, or use VS Code Live Server.
+3. Open `index.html` in a modern browser, or use the VS Code Live Server extension.
 
 ## Scope & Limitations
 
-This is a front-end UI concept, not a functioning e-commerce application. Product prices and content are illustrative. Cart, wishlist, search, account, checkout, newsletter, and several navigation actions are visual placeholders; there is no backend, authentication, payment processing, or persistent data storage.
+This repository contains a **front-end UI concept**, not a complete e-commerce application. Product prices and content are illustrative. Cart, wishlist, search, account, checkout, newsletter, and some navigation actions are visual placeholders. There is no backend, authentication, payment processing, or persistent data storage.
 
-## Notes
+## Future Improvements
 
-The responsive rules are implemented in the stylesheet, but the page should still be checked manually at common mobile, tablet, and desktop viewport sizes before being presented as production-ready.
-
-## Website Preview
-
-![HoneyTreats Homepage](homepage.webp)
+- Connect product, search, and cart interactions to a backend.
+- Add functional forms and navigation destinations.
+- Test and refine the layout across additional browsers and viewport sizes.
